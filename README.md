@@ -26,6 +26,16 @@ FLORO is pretrained using masked autoencoding on heterogeneous Earth observation
 
 ---
 
+## **Publication**
+
+**[FLORO: A multimodal geospatial foundation model for ecological remote sensing across sensors and scales](https://doi.org/10.1016/j.isprsjprs.2026.10.008)**  
+Jorge L. Rodríguez et al.  
+*ISPRS Journal of Photogrammetry and Remote Sensing*, 243, 811–839, 2027.
+
+📖 [Read the paper](https://doi.org/10.1016/j.isprsjprs.2026.10.008)
+
+---
+
 ## 🧠 **Architecture**
 
 FLORO uses a Vision Transformer encoder pretrained through masked autoencoding. During pretraining, heterogeneous remote sensing observations are tokenized and partially masked. The encoder learns latent representations from the visible tokens, while lightweight reconstruction decoders predict the masked content for each modality.
