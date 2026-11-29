@@ -185,3 +185,19 @@ FLORO/pangaea-bench/pangaea/datasets/espeletia_chm.py
 FLORO/pangaea-bench/pangaea/datasets/potsdam_ir_dem.py
 → PANGAEA/pangaea/datasets/potsdam_ir_dem.py
 ```
+
+### Citation
+
+```bibtex
+@article{RODRIGUEZ2027811,
+title = {FLORO: A multimodal geospatial foundation model for ecological remote sensing across sensors and scales},
+author = {Jorge L. Rodr{\'i}guez and Victor Angulo-Morales and Areej Alwahas and Mariana El{\'i}as-Lara and Fida Mohammad Thoker and Kasper Johansen and Bernard Ghanem and Fernando T. Maestre and Matthew F. McCabe},
+journal = {ISPRS Journal of Photogrammetry and Remote Sensing},
+volume = {243},
+pages = {811-839},
+year = {2027},
+issn = {0924-2716},
+doi = {https://doi.org/10.1016/j.isprsjprs.2026.10.008},
+url = {https://www.sciencedirect.com/science/article/pii/S0924271626005058},
+}
+```
